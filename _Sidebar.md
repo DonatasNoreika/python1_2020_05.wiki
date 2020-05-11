@@ -58,10 +58,6 @@
 ## 18 pamoka
 [UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 
-[Grafikai (Seaborn)](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)
-[Grafikai (Seaborn) - užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)
-[Grafikai (Seaborn) - atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
-
 ## 19 pamoka
 TESTAS
 
