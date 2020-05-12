@@ -1,5 +1,3 @@
-[Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
-
 ## 1 pamoka
 [Įžanga](https://github.com/DonatasNoreika/python1lygis/wiki/%C4%AE%C5%BEanga)
 
@@ -63,3 +61,5 @@ TESTAS
 
 ## 20 pamoka
 DARBŲ PRISTATYMAS
+
+[Savo programos kūrimas (kurso pabaigai)](https://github.com/DonatasNoreika/python1lygis/wiki/Savo-programos-k%C5%ABrimas-(kurso-pabaigai))
