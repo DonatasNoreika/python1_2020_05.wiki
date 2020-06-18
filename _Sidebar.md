@@ -34,9 +34,14 @@
 [Virtualios aplinkos, paleidžiamieji failai](https://github.com/DonatasNoreika/python1lygis/wiki/Virtualios-aplinkos,-paleid%C5%BEiamieji-failai)
 
 ## 12 pamoka
-[Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
+SQL pagrindai
+[DB 1](https://drive.google.com/drive/folders/1APFyjmrSK44StoB3ppZ0CqvO9Mfysry5?usp=sharing)
+[DB 2](https://drive.google.com/drive/folders/1gHdkHhPti0Kwh6bDFEVV0Gg7lufg1jGD?usp=sharing)
+[DB 3](https://drive.google.com/drive/folders/1hTPLJLG9raV5wr7vDhsZoRnuK7el6gm3?usp=sharing)
 
 ## 13 pamoka
+Darbas su DB per Python
+[Duomenų bazės 1](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)
 [Duomenų bazės 2 - SQLAlchemy ORM](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)
 
 ## 14 pamoka
