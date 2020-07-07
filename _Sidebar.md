@@ -71,9 +71,10 @@
 
 ## 17 pamoka
 [Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+[UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 
 ## 18 pamoka
-[UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+
 
 ## 19 pamoka
 TESTAS
