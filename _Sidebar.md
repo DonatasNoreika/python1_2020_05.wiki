@@ -75,7 +75,15 @@
 [UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
 
 ## 18 pamoka
+**Pillow**
+* [Darbas su nuotraukomis](https://github.com/robotautas/kursas/wiki/Pillow)
+* [Užduotys](https://github.com/robotautas/kursas/wiki/Pillow-u%C5%BEduotys)
+* [Atsakymai](https://github.com/robotautas/kursas/wiki/Pillow-atsakymai)
 
+**Email**
+* [El. pašto siuntimas](https://github.com/robotautas/kursas/wiki/Email)
+* [Užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
+* [Atsakymai](https://github.com/robotautas/kursas/wiki/Email-atsakymai)
 
 ## 19 pamoka
 TESTAS
